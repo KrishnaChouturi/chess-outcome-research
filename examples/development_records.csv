@@ -1,0 +1,11 @@
+study_id,mode,white_rating,black_rating,rating_difference,average_rating,rating_tier,time_control,selected_move,evaluation_cp_white,evaluation_x_average_rating,result,outcome,engine_nodes,engine_depth,engine_reported_seconds,engine_wall_seconds
+DEV001,development_smoke_test_excluded_from_research_sample,1952,1979,-27,1965.5,1900_to_below_2200,600+0,20,71,139550.5,0-1,black_win,1000509,21,3.986,4.003088
+DEV002,development_smoke_test_excluded_from_research_sample,1363,1271,92,1317.0,1300_to_below_1600,600+0,22,-500,-658500.0,1/2-1/2,draw,1000313,22,2.888,2.898165
+DEV003,development_smoke_test_excluded_from_research_sample,1550,1632,-82,1591.0,1300_to_below_1600,600+0,24,-964,-1533724.0,0-1,black_win,1000592,21,1.189,1.200748
+DEV004,development_smoke_test_excluded_from_research_sample,1367,1393,-26,1380.0,1300_to_below_1600,600+0,24,-484,-667920.0,0-1,black_win,1000420,23,2.396,2.407049
+DEV005,development_smoke_test_excluded_from_research_sample,1734,1738,-4,1736.0,1600_to_below_1900,600+0,25,-381,-661416.0,1/2-1/2,draw,1000513,23,5.115,5.126062
+DEV006,development_smoke_test_excluded_from_research_sample,1153,1158,-5,1155.5,1000_to_below_1300,600+0,20,-886,-1023773.0,1/2-1/2,draw,1000652,21,1.137,1.147432
+DEV007,development_smoke_test_excluded_from_research_sample,1643,1691,-48,1667.0,1600_to_below_1900,600+0,21,787,1311929.0,1-0,white_win,1000436,25,1.313,1.322797
+DEV008,development_smoke_test_excluded_from_research_sample,1491,1401,90,1446.0,1300_to_below_1600,600+0,24,662,957252.0,1-0,white_win,1000315,23,1.72,1.730255
+DEV009,development_smoke_test_excluded_from_research_sample,1500,1622,-122,1561.0,1300_to_below_1600,600+0,21,449,700889.0,1-0,white_win,1000150,22,5.146,5.157665
+DEV010,development_smoke_test_excluded_from_research_sample,1925,1920,5,1922.5,1900_to_below_2200,600+0,24,-587,-1128507.5,1/2-1/2,draw,1000079,22,2.288,2.299939

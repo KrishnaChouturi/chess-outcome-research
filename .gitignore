@@ -1,0 +1,35 @@
+# Python and local development environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Downloaded engines and source archives
+engine/*
+!engine/PUT_STOCKFISH_HERE.txt
+*.exe
+*.zip
+*.7z
+*.zst
+*.part
+
+# Local data, full run outputs, and account mappings
+/data/
+/runs/
+account_key.csv
+selected_source_games.pgn
+exclusions.csv
+run_summary.json
+records.csv
+
+# Machine-specific overrides and credentials
+config.local.json
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db

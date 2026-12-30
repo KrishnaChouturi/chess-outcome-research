@@ -1,0 +1,11 @@
+{
+  "stockfish_path": "engine",
+  "required_stockfish_version": "17.1",
+  "threads": 1,
+  "hash_mb": 256,
+  "nodes_per_position": 1000000,
+  "position_seed": 2026,
+  "target_games": 10,
+  "source_prefix_mib": 4,
+  "max_games_to_scan": 50000
+}

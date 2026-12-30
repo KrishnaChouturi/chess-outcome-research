@@ -1,0 +1,6 @@
+Download the Windows x86-64 ZIP for Stockfish 17.1:
+https://github.com/official-stockfish/Stockfish/releases/download/sf_17.1/stockfish-windows-x86-64.zip
+
+Extract the ZIP into this engine folder. Keep its files together.
+check_setup.py searches subfolders for the Stockfish executable automatically.
+The engine executable is not included in this starter package.

@@ -1,0 +1,85 @@
+{
+  "recorded_date": "2026-12-29",
+  "mode": "development_smoke_test_excluded_from_research_sample",
+  "status": "complete",
+  "interpretation": "Development collection check only. Excluded from pilot and main study. No prediction models fitted.",
+  "sampling_rule": "first eligible games in a bounded archive prefix; not a random research sample",
+  "config": {
+    "stockfish_path": "engine",
+    "required_stockfish_version": "17.1",
+    "threads": 1,
+    "hash_mb": 256,
+    "nodes_per_position": 1000000,
+    "position_seed": 2026,
+    "target_games": 10,
+    "source_prefix_mib": 4,
+    "max_games_to_scan": 50000
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows 11",
+    "packages": {
+      "chess": "1.11.2",
+      "zstandard": "0.23.0"
+    }
+  },
+  "engine": {
+    "name": "Stockfish 17.1"
+  },
+  "source": {
+    "source_url": "https://database.lichess.org/standard/lichess_db_standard_rated_2026-06.pgn.zst",
+    "downloaded_utc": "2026-12-29T23:40:00.214227+00:00",
+    "bytes_saved": 4194304,
+    "byte_cap": 4194304,
+    "sha256": "c43f0d0f8bee25836b68857e101c4a8e5a6711df7b02ffd36b98252466e51574",
+    "partial_archive": true
+  },
+  "scanned_games": 212,
+  "accepted_games": 10,
+  "excluded_by_reason": {
+    "wrong_time_control": 190,
+    "rating_out_of_range": 7,
+    "no_eligible_position": 5
+  },
+  "engine_wall_seconds": 27.293,
+  "wall_seconds": 32.32,
+  "checks": {
+    "record_count": true,
+    "unique_game_ids": true,
+    "summary_game_ids": true,
+    "exclusion_totals": true,
+    "exclusion_reason_counts": true,
+    "account_key_unique": true,
+    "source_fields_and_calculations": true,
+    "legal_moves_selected_positions_and_history": true,
+    "selection_seed_reproduced": true,
+    "account_links_no_repeated_players": true,
+    "terminal_results_consistent": true,
+    "planned_engine_settings": true,
+    "engine_time_total": true,
+    "source_excerpt_hash_matches": true,
+    "all_exclusion_reasons_verified_against_archive": true,
+    "all_engine_scores_independently_reproduced": true
+  },
+  "outcomes": {
+    "black_win": 3,
+    "draw": 4,
+    "white_win": 3
+  },
+  "rating_groups": {
+    "1900_to_below_2200": 2,
+    "1300_to_below_1600": 5,
+    "1600_to_below_1900": 2,
+    "1000_to_below_1300": 1
+  },
+  "engine_nodes_range": [
+    1000079,
+    1000652
+  ],
+  "engine_depth_range": [
+    21,
+    25
+  ],
+  "reproduced_engine_scores": 10,
+  "publication_note": "Selected summary. Local executable path, accepted source-game IDs, and account mappings omitted."
+}
